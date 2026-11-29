@@ -128,7 +128,7 @@ body:has(.hero.live) .sp-div{height:1px;background:rgba(255,255,255,.4);margin:4
 .sc2-sum{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:24px;line-height:1.4;color:#18181B;margin:30px 0 0;padding-top:22px;border-top:1px solid #E3E9E9}
 @media (max-width:800px){.sc2-two,.sc2-pair{grid-template-columns:1fr}.sc2-pair>div+div{border-left:0;padding-left:0;margin-top:18px}}
 /* 25 Nov: School Culture version 3 = cards beside the intro */
-.sc3{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:44px;align-items:start}.sc3-side .rc .t{font-size:17.5px}
+.sc3{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:44px;align-items:start}.sc3-side .rc .t{font-size:17.5px}
 .sc3-main p{line-height:1.7}.sc3-about{margin-top:34px}.sc3-about p{margin:0 0 14px}
 .sc3-about p.sc2-sum{margin-top:30px}
 /* 27 Nov 'all five': pair cards, summary highlight, larger text, tiles stay in view */
