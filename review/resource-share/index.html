@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Share a resource (prototype)</title>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#0B50A1;--orange:#F68B21;--ink:#18181B;--grey:#4F5D5D;--line:#E3E9E9;--tint:#E8F0F9}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Source Sans 3',Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 24px 40px}
+  h1{font-family:'Playfair Display',Georgia,serif;font-size:30px;margin:0 0 6px}
+  .lead{color:var(--grey);margin:0 0 22px}
+  label{display:block;font-weight:700;margin:18px 0 6px}
+  .hint{font-weight:400;color:var(--grey);font-size:14px}
+  input[type=text],input[type=url],textarea,select{width:100%;font:inherit;padding:10px 12px;border:1px solid #C9D2D2;border-radius:8px;background:#fff}
+  textarea{min-height:96px;resize:vertical}
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+  .choice{display:flex;gap:10px;margin:6px 0 0}
+  .choice button{flex:1;font:inherit;font-weight:700;padding:10px;border:1px solid #C9D2D2;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+  .choice button[aria-pressed=true]{background:var(--tint);border-color:var(--blue);color:var(--blue)}
+  .drop{border:2px dashed #C9D2D2;border-radius:10px;padding:18px;text-align:center;color:var(--grey)}
+  .drop input{margin-top:8px}
+  .trap{position:absolute;left:-9999px}
+  .send{margin-top:24px;font:inherit;font-weight:700;font-size:17px;padding:12px 26px;border:0;border-radius:8px;background:var(--blue);color:#fff;cursor:pointer}
+  .send[disabled]{opacity:.6;cursor:wait}
+  .msg{margin-top:18px;padding:14px 16px;border-radius:8px;display:none}
+  .msg.ok{display:block;background:#E8F3E8;color:#1F5A22;border-left:4px solid #459B48}
+  .msg.err{display:block;background:#FDECEC;color:#8A1C1C;border-left:4px solid #C8102E}
+  .small{font-size:13px;color:var(--grey);margin-top:18px}
+</style>
+</head>
+<body>
+<div style="background:#1F2937;color:#fff;text-align:center;font:600 14px Source Sans 3,Arial;padding:8px">Prototype preview. Nothing is uploaded or saved.</div>
+<div class="wrap">
+  <h1>Share a resource</h1>
+  <p class="lead">Share a resource with other school leaders. It can be a link or a file. It appears on the topic's Community resources page straight away.</p>
+
+  <form id="f" novalidate>
+    <label for="topic">Topic</label>
+    <select id="topic" required>
+      <option value="">Choose a topic</option>
+      <option>School Culture</option><option>Teaching and Learning</option><option>Observation and Feedback</option><option>Data and Improvement</option><option>Shared Leadership</option><option>Equitable Schools</option>
+    </select>
+
+    <label for="name">Resource name</label>
+    <input type="text" id="name" maxlength="120" required>
+
+    <label for="description">Short description <span class="hint">What is it, and how can it help?</span></label>
+    <textarea id="description" maxlength="600" required></textarea>
+
+    <label>Link or file</label>
+    <div class="choice" role="group" aria-label="Link or file">
+      <button type="button" data-mode="link" aria-pressed="true">Paste a link</button>
+      <button type="button" data-mode="file" aria-pressed="false">Upload a file</button>
+    </div>
+    <div id="linkBox"><label for="link" class="hint" style="font-weight:400">Full link, starting with https://</label><input type="url" id="link" placeholder="https://"></div>
+    <div id="fileBox" hidden><div class="drop">PDF, Word, PowerPoint, Excel or an image, up to 25 MB<br><input type="file" id="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.png,.jpg,.jpeg"></div></div>
+
+    <label for="who">Your name or organisation <span class="hint">(optional, shown with the resource)</span></label>
+    <input type="text" id="who" maxlength="80">
+
+    <input type="text" id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <button class="send" id="send" type="submit">Share resource</button>
+    <div class="msg" id="msg" role="status"></div>
+    <p class="small">Please share only resources you have the right to share. GSL may remove a resource at any time.</p>
+  </form>
+</div>
+<div class="wrap" id="pv" style="border-top:1px solid #E3E9E9;margin-top:10px">
+  <p style="display:inline-block;background:#FEF3E7;color:#9A4E00;font-weight:700;font-size:13px;padding:4px 10px;border-radius:6px;margin:0 0 10px">What partners then see on the portal</p>
+  <h1 style="font-size:26px"><span id="pvTopic">School Culture</span>: Community resources</h1>
+  <p class="lead">Resources shared by school leaders and partners.</p>
+  <table id="pvTable" style="width:100%;border-collapse:collapse;border:1px solid #E3E9E9;border-radius:12px"><tbody>
+    <tr><td style="padding:14px 16px;border-bottom:1px solid #E3E9E9;vertical-align:top"><p style="margin:0;font-weight:700">Example: Staff culture survey template</p><p style="margin:4px 0 0;color:#4F5D5D">Example row. A short survey to check how staff feel about school culture.</p><p style="margin:6px 0 0;font-size:13px;color:#6B7280">Shared 28 Nov 2026 by an example school</p></td><td style="padding:14px 16px;border-bottom:1px solid #E3E9E9;vertical-align:middle;white-space:nowrap"><a href="#" style="font-weight:700;color:#0B50A1">View Word ↗</a></td></tr>
+  </tbody></table>
+</div>
+<script>
+  // PREVIEW ONLY: nothing is uploaded or saved. The real form calls the Apps Script.
+  window.google = { script: { run: (function () {
+    var ok, fail; var api = { withSuccessHandler: function (f) { ok = f; return api; }, withFailureHandler: function (f) { fail = f; return api; },
+      submitResource: function (d) { setTimeout(function () {
+        var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+        var kind = d.mode === 'file' ? 'View file ↗' : 'Open link ↗';
+        var when = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+        var tr = document.createElement('tr');
+        tr.innerHTML = '<td style="padding:14px 16px;border-bottom:1px solid #E3E9E9;vertical-align:top;background:#FFFBEA"><p style="margin:0;font-weight:700">' + esc(d.name) + '</p><p style="margin:4px 0 0;color:#4F5D5D">' + esc(d.description) + '</p><p style="margin:6px 0 0;font-size:13px;color:#6B7280">Shared ' + when + (d.who ? ' by ' + esc(d.who) : '') + '</p></td><td style="padding:14px 16px;border-bottom:1px solid #E3E9E9;vertical-align:middle;white-space:nowrap;background:#FFFBEA"><a href="#" style="font-weight:700;color:#0B50A1">' + kind + '</a></td>';
+        document.getElementById('pvTopic').textContent = d.topic;
+        document.querySelector('#pvTable tbody').prepend(tr);
+        document.getElementById('pv').scrollIntoView({ behavior: 'smooth' });
+        ok({ ok: true, message: 'Thank you. Your resource is now on the ' + d.topic + ' page. (Preview: nothing was saved.)' });
+      }, 700); } };
+    return api; })() } };
+</script>
+<script>
+  var mode = 'link';
+  document.querySelectorAll('.choice button').forEach(function (b) {
+    b.onclick = function () {
+      mode = b.dataset.mode;
+      document.querySelectorAll('.choice button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      document.getElementById('linkBox').hidden = mode !== 'link';
+      document.getElementById('fileBox').hidden = mode !== 'file';
+    };
+  });
+  function show(ok, text) { var m = document.getElementById('msg'); m.className = 'msg ' + (ok ? 'ok' : 'err'); m.textContent = text; }
+  function val(id) { return document.getElementById(id).value; }
+  document.getElementById('f').onsubmit = function (e) {
+    e.preventDefault();
+    var d = { topic: val('topic'), name: val('name'), description: val('description'), who: val('who'), website: val('website'), mode: mode, link: val('link') };
+    if (!d.topic || !d.name.trim() || !d.description.trim()) return show(false, 'Please choose a topic and add a name and a short description.');
+    var btn = document.getElementById('send'); btn.disabled = true; btn.textContent = 'Sharing...';
+    var done = function (r) { btn.disabled = false; btn.textContent = 'Share resource'; show(true, r.message); document.getElementById('f').reset(); };
+    var fail = function (err) { btn.disabled = false; btn.textContent = 'Share resource'; show(false, (err && err.message) || 'Something went wrong. Please try again.'); };
+    var send = function () { google.script.run.withSuccessHandler(done).withFailureHandler(fail).submitResource(d); };
+    if (mode === 'file') {
+      var f = document.getElementById('file').files[0];
+      if (!f) return fail({ message: 'Please choose a file.' });
+      if (f.size > 25 * 1024 * 1024) return fail({ message: 'The file is larger than 25 MB.' });
+      var rd = new FileReader();
+      rd.onload = function () { d.fileName = f.name; d.fileType = f.type; d.fileData = String(rd.result).split(',')[1]; send(); };
+      rd.readAsDataURL(f);
+    } else send();
+  };
+</script>
+</body>
+</html>
