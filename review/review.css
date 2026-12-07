@@ -225,7 +225,7 @@ a.sp:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,80,161,.14)
 .sopen{align-self:center;font-weight:700;color:#281A39;text-decoration:none;padding:8px 16px;border-radius:4px;box-shadow:inset 0 0 0 2px #281A39;white-space:nowrap}.sopen:hover{background:#281A39;color:#fff}
 .tmore summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--m-text);padding:2px 0;width:max-content}
 /* 7 Dec 2026: How-to guide page (GSL's HLA 1 how-to article as a page) */
-.ht-intro .lead{font-size:18.5px;color:#18181B;max-width:none;margin:0 0 12px}.ht-intro p{max-width:78ch}
+.ht-intro .lead{font-size:18.5px;color:#18181B;max-width:none;margin:0 0 12px}.ht-intro p{max-width:none}
 .ht-ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0 10px}
 .ht-way{position:relative;background:#E8F3E8;border-radius:12px;padding:18px 20px 16px;border-top:4px solid #459B48}
 .ht-way h3{margin:6px 0 6px;font-size:18px;color:#2E6B30}.ht-way p{margin:0;font-size:15.5px;color:#3D4654}
@@ -239,17 +239,17 @@ a.sp:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,80,161,.14)
 .ht-s .stitle{font-weight:700;font-size:17.5px;color:#281A39;text-decoration:none}.ht-s .stitle:hover{text-decoration:underline}
 .ht-s .sdesc{margin:4px 0 0;color:#3D4654;font-size:15.5px}
 .ht-q{background:var(--m-tint);border-left:4px solid var(--m);border-radius:0 8px 8px 0;padding:10px 14px}
-.ht-ql{margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#281A39}
+.ht-ql{margin:0 0 4px;font-size:14.5px;font-weight:700;color:#281A39}
 .ht-q ul{margin:0;padding-left:18px}.ht-q li{font-size:15.5px;margin:2px 0;color:#18181B}
-.ht-sups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 8px}
+.ht-sups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 8px;align-items:start}
 .ht-sup{display:flex;flex-direction:column;background:#fff;border:1px solid #E3E9E9;border-radius:12px;padding:18px 20px}
 .ht-sup p{margin:10px 0 6px;font-weight:600}.ht-sup ul{margin:0 0 8px;padding-left:18px;font-size:15px;color:#3D4654}.ht-sup li{margin:4px 0}
 .ht-ic{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:10px;background:#E8F3E8;color:#459B48;font-size:19px}
-.ht-go{margin-top:auto;padding-top:8px;font-weight:700;color:#2E6B30!important;text-decoration:none}.ht-go:hover{text-decoration:underline}
+.ht-go{margin-top:4px;padding-top:4px;font-weight:700;color:#2E6B30!important;text-decoration:none}.ht-go:hover{text-decoration:underline}
 .ht-chs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 8px}
 .ht-ch{display:flex;gap:14px;background:#fff;border:1px solid #E3E9E9;border-left:4px solid #459B48;border-radius:10px;padding:16px 18px}
 .ht-cn{flex:0 0 auto;font-family:'Playfair Display',Georgia,serif;font-size:30px;line-height:1;color:#459B48;font-weight:700}
-.ht-ch p{margin:0;font-size:15.5px;color:#3D4654}.ht-ch .ht-cs{font-weight:700;color:#18181B;font-size:16.5px;margin:0 0 6px}
+.ht-ch p{margin:0;font-size:15.5px;color:#3D4654}.ht-ch b{color:#18181B}.ht-ch .ht-cs{font-weight:700;color:#18181B;font-size:16.5px;margin:0 0 6px}
 @media (max-width:900px){.ht-ways,.ht-sups,.ht-chs{grid-template-columns:1fr}.ht-row{grid-template-columns:44px minmax(0,1fr)}.ht-q{grid-column:2}}
 .tmore-in{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px;padding:14px 18px;border-left:3px solid var(--m);background:#fff;border-radius:0 10px 10px 0;font-size:16px;line-height:1.5}
 .tmore-in h3{margin:4px 0 6px;font-size:16px}.tmore-in ol,.tmore-in ul{margin:0 0 8px;padding-left:20px}.tmore-in p{margin:0 0 8px}
