@@ -198,7 +198,12 @@ a.sp:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,80,161,.14)
 .bphoto::after{content:"";position:absolute;width:64px;height:56px;left:-18px;bottom:26px;background:#F68B21;opacity:.85;clip-path:polygon(0 0,100% 40%,20% 100%)}
 .bphoto img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;filter:grayscale(1) sepia(1) saturate(3.4) hue-rotate(-26deg) brightness(.93) contrast(1.08)}
 .bphoto figcaption{margin-top:6px;font-size:12.5px;text-align:right;color:#4a3b5c}.bphoto figcaption a{color:inherit}
-.tmod{margin-top:32px;padding:26px 30px 14px;border-radius:4px;background:var(--m-tint);color:#281A39}
+.tmod{margin-top:18px;padding:0;border-radius:4px;background:var(--m-tint);color:#281A39}
+.tmod .msum{display:flex;align-items:center;gap:14px;padding:20px 30px;cursor:pointer;list-style:none}.tmod .msum::-webkit-details-marker{display:none}
+.tmod .msum h2{margin:0}.tmod .msum .mtag{margin:0;flex:0 0 auto}
+.tm-arrow{flex:0 0 auto;font-size:20px;line-height:1;color:var(--m-text);transition:transform .15s}.tmod[open] .tm-arrow{transform:rotate(90deg)}
+.tmod .msum:hover h2{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.tmod .mbody{padding:0 30px 14px}.tmod .mbody .mintro{margin:0 0 16px}
 .mhead{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:32px;align-items:start;margin-bottom:18px}
 .mtag{display:inline-block;margin:0 0 4px;font-size:13px;font-weight:700;line-height:1;letter-spacing:.06em;text-transform:uppercase;background:var(--m-strong);padding:7px 10px;border-radius:4px}
 .tmod h2{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:500;font-size:32px;line-height:1.2;margin:6px 0 10px}
