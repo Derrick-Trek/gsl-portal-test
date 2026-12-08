@@ -340,6 +340,10 @@ body:has(.cws) .intro p{max-width:none}.intro .c3{list-style:none;margin:4px 0 1
 .kh-body table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}.kh-body td{border:1px solid #E3E9E9;padding:8px 10px;vertical-align:top}.kh-body tr:first-child td{background:#F6EBF5;font-weight:700}
 /*v2*/
 .h2v-explore{margin-top:34px}.h2v-explore .sc2-cards{margin-top:14px}
+/* 8 Dec (his 'so fat'): slim cards: thin band, smaller title and line, one-line button */
+.h2v-explore .rc .band{padding:7px 14px 6px}.h2v-explore .rc .band .num{font-size:24px}.h2v-explore .rc .band i{font-size:17px}
+.h2v-explore .rc .t{padding:10px 14px 2px;font-size:15.5px}.h2v-explore .rc .d{padding:0 14px;font-size:13.5px;line-height:1.45}
+.h2v-explore .rc .go{margin:10px 12px 12px;padding:7px 10px;font-size:13.5px;white-space:nowrap}
 
 /* HLA 2 overview, version 2 */
 .h2v-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;margin:6px 0 10px}
