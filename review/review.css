@@ -117,10 +117,10 @@ body:has(.hero.live) .sp-div{height:1px;background:rgba(255,255,255,.4);margin:4
 /* 25 Nov: School Culture version 2 ('cook' pass) */
 .sc2-head{display:flex;align-items:center;gap:14px;margin:4px 0 0}.sc2-head h1{margin:0}
 .sc2-tag{flex:0 0 auto;background:#F68B21;color:#fff;font-weight:900;font-size:14px;letter-spacing:.04em;padding:5px 11px;border-radius:6px;line-height:1.2}
-.sc2-sub{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:21px;color:#0B50A1;margin:6px 0 18px}
+.sc2-sub{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:21px;color:#0B50A1;margin:6px 0 14px}
 .sc2-lead p{font-size:18.5px;line-height:1.65;color:#18181B;margin:0}
 .sc2-cards{margin-top:26px}.sc2-cards .rc .d{color:#4F5D5D;white-space:pre-line}
-.sc2-about{margin-top:46px;padding-top:6px;border-top:1px solid #E3E9E9}.sc2-about .h2{margin:26px 0 16px}
+.sc2-about{margin-top:46px;padding-top:6px;border-top:1px solid #E3E9E9}.sc2-about .h2{margin:18px 0 14px}  /* 8 Dec (his 'space distribution'): tighter top of every HLA overview */
 .sc2-two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.sc2-two p,.sc2-p{margin:0 0 14px;line-height:1.7}
 .sc2-p{margin-top:8px}
 .sc2-pair{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:22px 0 8px}
@@ -131,7 +131,7 @@ body:has(.hero.live) .sp-div{height:1px;background:rgba(255,255,255,.4);margin:4
 @media (max-width:800px){.sc2-two,.sc2-pair{grid-template-columns:1fr}.sc2-pair>div+div{border-left:0;padding-left:0;margin-top:18px}}
 /* 25 Nov: School Culture version 3 = cards beside the intro */
 .sc3{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:44px;align-items:start}.sc3-side .rc .t{font-size:17.5px}
-.sc3-main p{line-height:1.7}.sc3-about{margin-top:34px}.sc3-about p{margin:0 0 14px}
+.sc3-main p{line-height:1.7}.sc3-about{margin-top:22px}.sc3-about p{margin:0 0 14px}
 .sc3-about p.sc2-sum{margin-top:30px}
 /* 27 Nov 'all five': pair cards, summary highlight, larger text, tiles stay in view */
 .sc3-about p{font-size:17px}
