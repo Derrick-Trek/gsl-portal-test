@@ -403,6 +403,6 @@ main .h5-side p{margin:0;font-size:16px}
 .h5-proof i{font-size:26px;color:#2E6B30}
 main .h5-proof p{margin:0;font-size:17px;font-weight:600;color:#18181B}
 main .h5-ask{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-style:italic;color:#0B50A1;margin:18px 0 8px}
-.h5-pull{margin:20px 0 26px;padding:18px 26px;border-radius:14px;background:#92298E;color:#fff;text-align:center}
-main .h5-pull p{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:26px;line-height:1.3;color:#fff}
+.h5-pull{margin:18px 0;padding:6px 0 6px 20px;border-left:4px solid #92298E}  /* 8 Dec: calm quote, not a band */
+main .h5-pull p{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:21px;line-height:1.35;color:#7A2277}
 main .h5-close{font-family:'Playfair Display',Georgia,serif;font-size:21px;color:#18181B;margin:12px 0 0}
