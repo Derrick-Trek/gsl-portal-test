@@ -314,6 +314,17 @@ body:has(.cws) .intro p{max-width:none}.intro .c3{list-style:none;margin:4px 0 1
 @media (max-width:560px){.grid3,.g4,.studies{grid-template-columns:1fr}.flex3 .tc{flex-basis:100%}.bar-in .sep,.bar-in .sep+*{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
+/* ===== 8 Dec 2026 (his rule): FONT HARMONY. One type scale for every topic page:
+   lead 18.5 / body 17 / secondary 15.5 / label 14.5. Headings stay Playfair, text stays Source Sans 3. ===== */
+main p, main .lead, main .ht-intro p, main .ht-below, main .kh-body p, main .kh-body li{font-size:17px}
+main .sc2-lead p, main .sc2-lead{font-size:18.5px}
+main .sdesc, main .ht-q li, main .ht-way p, main .ht-sup ul, main .ht-sup li, main .ht-ch p, main .oj-intro, main .oj-intro p,
+main .refs, main .refs p, main .as .p, main .mintro, main .tmore-in li, main .tmore-in p, main .h2-mind li, main .h2-levels li,
+main .studies .st div, main .studies .st p, main .h2-pls{font-size:15.5px}
+main .ht-ql, main .ht-go, main .sopen, main .as .o{font-size:14.5px}
+main .evd li{font-size:18px}
+main .ht-sup p{font-size:16px}
+
 /* ===== HLA 2 test pages (build_hla2.py, 8 Dec 2026) ===== */
 .h2-fig{margin:22px 0}
 .h2-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -325,7 +336,7 @@ body:has(.cws) .intro p{max-width:none}.intro .c3{list-style:none;margin:4px 0 1
 .h2-mp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:10px 0 8px}
 .h2-col{background:#fff;border:1px solid #E3E9E9;border-top:4px solid #0B50A1;border-radius:12px;padding:16px 18px}
 .h2-col h3{margin:0 0 10px;font-size:18px;color:#0B50A1}
-.h2-mind{margin:0;padding-left:20px}.h2-mind li{margin:0 0 10px;font-size:15.5px}
+.h2-mind{margin:0;padding-left:20px}.h2-mind li{margin:0 0 10px}
 .h2-levels{list-style:none;margin:0;padding:0}.h2-levels li{display:flex;flex-direction:column;gap:4px;margin:0 0 12px;font-size:15.5px}
 .h2-lv{align-self:flex-start;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
 .h2-emerging{background:#FDE8D3;color:#9A4E00}.h2-progressing{background:#D6EEF9;color:#0B6384}.h2-developed{background:#E8F3E8;color:#2E6B30}
