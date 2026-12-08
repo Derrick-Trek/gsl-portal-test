@@ -282,6 +282,8 @@ a.sp:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(11,80,161,.14)
 .evd li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:baseline;margin:0;padding:0 0 0 18px;background:none;border:0;border-left:3px solid #92298E;border-radius:0;font-family:'Source Sans 3',Arial,sans-serif;font-style:normal;font-weight:400;font-size:19px;line-height:1.5;color:#18181B;max-width:80ch}
 .evd .ref{font-size:14px;font-weight:700;color:#7A2277;text-decoration:none;white-space:nowrap}.evd .ref:hover{text-decoration:underline}
 .refs-h{font-family:'Playfair Display',Georgia,serif;font-size:20px;margin:0 0 8px}
+/* 8 Dec 2026: GSL's on-the-job intro inside each column */
+.oj-intro{padding:14px 18px 6px;background:#F7F9FB;border-bottom:1px solid #E3E9E9;font-size:14.5px;color:#3D4654}.oj-intro p{margin:0 0 8px}.oj-intro strong{color:#18181B}
 .refs{font-size:15px;color:#4F5D5D;margin:0 0 30px}.refs p{margin:0 0 8px;padding:2px 6px;border-radius:6px}.refs p:target{background:#F6EBF5}.refs .refn{font-weight:700;color:#18181B;margin-right:4px}
 .studies{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.st{border:1px solid #E3E9E9;border-radius:14px;overflow:hidden}
 .st img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}.st div{padding:12px 16px;font-size:13.5px;line-height:1.5}.st p{margin:0}
