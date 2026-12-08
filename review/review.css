@@ -377,6 +377,7 @@ main .ht-sup p{font-size:15.5px}
 @media (max-width:900px){.h2-trio,.h2-mp{grid-template-columns:1fr}.kh-body{padding-left:22px}}
 
 /* ===== HLA 3 extra (8 Dec 2026): overview split into GSL's own reasons, story and needs ===== */
+.h3-banner{display:block;width:100%;aspect-ratio:10/3;object-fit:cover;border-radius:14px;margin:16px 0 20px}  /* 8 Dec: GSL HLA 3 photo */
 main .h3-q{font-weight:700;color:#0B50A1;margin:22px 0 10px}
 .h3-rs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 22px}
 .h3-r{--c:#26ACE2;--t:#0B6384;--bg:#E6F5FC;background:var(--bg);border:0;border-top:5px solid var(--c);border-radius:12px;padding:14px 16px}  /* 8 Dec (his 'bland'): one of the 4 colours each */
