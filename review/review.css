@@ -392,3 +392,4 @@ main .h3-story p{margin:0;font-size:17px;font-style:italic;color:#18181B}
 
 /* ===== HLA 4 extra ===== */
 .h3-r:nth-child(4):not(.key){--c:#92298E;--t:#7A2277;--bg:#F6EBF5}
+.h4-cycle{display:block;width:546px;max-width:100%;height:auto;margin:10px auto 22px}  /* GSL's cycle picture at its real size */
